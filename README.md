@@ -35,17 +35,17 @@ The purpose of this project is to become familiar with the Laravel framework by 
 
 # 5. Installation Steps
 1. **Verify PHP Installation:** Add PHP to the system environment variables and check the version.
-   ![PHP Version](Screenshots/php-version.png.png)
+   ![PHP Version](Screenshots/1php-version.png.png)
 2. **Verify Composer:** Check that Composer dependency manager is installed.
-   ![Composer Version](Screenshots/composer-version.png.png)
+   ![Composer Version](Screenshots/2composer-version.png.png)
 3. **Verify Git:** Check the installed version of Git version control.
-   ![Git Version](Screenshots/git-version.png.png)
+   ![Git Version](Screenshots/3git-version.png.png)
 4. **Verify MySQL:** Ensure MySQL is installed and running through XAMPP.
-   ![MySQL Version](Screenshots/mysql-version.png.png)
+   ![MySQL Version](Screenshots/4mysql-version.png.png)
 5. **Open VS Code:** Open the development environment text editor.
-   ![VS Code](Screenshots/vscode.png.png)
+   ![VS Code](Screenshots/5vscode.png.png)
 6. **Install Laravel:** Check the Laravel installer version.
-   ![Laravel Version](Screenshots/laravel-version.png.png)
+   ![Laravel Version](Screenshots/6laravel-version.png.png)
 7. **Serve Application:** Start the local Laravel development server using the Artisan command.
    ![Artisan Serve](Screenshots/7.artisan-serve.png.png)
 8. **View Homepage:** Open a browser to `http://127.0.0.1:8000` to view the running application.
