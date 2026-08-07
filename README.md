@@ -35,21 +35,21 @@ The purpose of this project is to become familiar with the Laravel framework by 
 
 # 5. Installation Steps
 1. **Verify PHP Installation:** Add PHP to the system environment variables and check the version.
-   ![PHP Version](screenshots/php-version.png)
+   ![PHP Version](Screenshots/php-version.png)
 2. **Verify Composer:** Check that Composer dependency manager is installed.
-   ![Composer Version](screenshots/composer-version.png)
+   ![Composer Version](Screenshots/composer-version.png)
 3. **Verify Git:** Check the installed version of Git version control.
-   ![Git Version](screenshots/git-version.png)
+   ![Git Version](Screenshots/git-version.png)
 4. **Verify MySQL:** Ensure MySQL is installed and running through XAMPP.
-   ![MySQL Version](screenshots/mysql-version.png)
+   ![MySQL Version](Screenshots/mysql-version.png)
 5. **Open VS Code:** Open the development environment text editor.
-   ![VS Code](screenshots/vscode.png)
+   ![VS Code](Screenshots/vscode.png)
 6. **Install Laravel:** Check the Laravel installer version.
-   ![Laravel Version](screenshots/laravel-version.png)
+   ![Laravel Version](Screenshots/laravel-version.png)
 7. **Serve Application:** Start the local Laravel development server using the Artisan command.
-   ![Artisan Serve](screenshots/artisan-serve.png)
+   ![Artisan Serve](Screenshots/artisan-serve.png)
 8. **View Homepage:** Open a browser to `http://127.0.0.1:8000` to view the running application.
-   ![Hello Laravel Homepage](screenshots/hello-laravel-homepage.png)
+   ![Hello Laravel Homepage](Screenshots/hello-laravel-homepage.png)
 
 ---
 
@@ -85,21 +85,21 @@ The purpose of this project is to become familiar with the Laravel framework by 
 ---
 
 # 9. Screenshots
-* ![PHP Version](screenshots/php-version.png)
+* ![PHP Version](Screenshots/php-version.png)
   *Caption: Verifying PHP environment configuration via PowerShell.*
-* ![Composer Version](screenshots/composer-version.png)
+* ![Composer Version](Screenshots/composer-version.png)
   *Caption: Ensuring Composer is installed globally.*
-* ![Laravel Version](screenshots/laravel-version.png)
+* ![Laravel Version](Screenshots/laravel-version.png)
   *Caption: Checking the Laravel installation.*
-* ![Git Version](screenshots/git-version.png)
+* ![Git Version](Screenshots/git-version.png)
   *Caption: Verifying Git version control is ready to use.*
-* ![MySQL Version](screenshots/mysql-version.png)
+* ![MySQL Version](Screenshots/mysql-version.png)
   *Caption: Ensuring the database service is running.*
-* ![VS Code](screenshots/vscode.png)
+* ![VS Code](Screenshots/vscode.png)
   *Caption: The project opened inside the VS Code editor.*
-* ![Artisan Serve](screenshots/artisan-serve.png)
+* ![Artisan Serve](Screenshots/artisan-serve.png)
   *Caption: Running the local Laravel development server.*
-* ![Hello Laravel Homepage](screenshots/hello-laravel-homepage.png)
+* ![Hello Laravel Homepage](Screenshots/hello-laravel-homepage.png)
   *Caption: The Laravel web application rendering successfully in the browser.*
 
 ---
