@@ -88,7 +88,7 @@ The purpose of this project is to become familiar with the Laravel framework by 
 ---
 
 # 9. Screenshots
-* ![PHP Version](Screenshots/1php-version.png,png)
+* ![PHP Version](Screenshots/1php-version.png.png)
   *Caption: Verifying PHP environment configuration via PowerShell.*
 * ![Composer Version](Screenshots/2composer-version.png.png)
   *Caption: Ensuring Composer is installed globally.*
