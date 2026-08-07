@@ -69,6 +69,7 @@ The purpose of this project is to become familiar with the Laravel framework by 
 3. **Laravel Installation & Missing Package Errors:** Struggled to find and install the Laravel installer globally, resulting in persistent red error outputs in the terminal when trying to execute or locate the command.
 4. **Configuration Syntax Error in `php.ini`:** While modifying the PHP configuration file, a typographical error caused the terminal to crash or throw an explicit `syntax error, unexpected '('` warning pointing directly to a specific line number.
 5. **Missing Module and Extension Warnings:** Running PHP commands triggered multiple warning messages in the terminal indicating that dynamic libraries and modules (such as `ftp`, `snmp`, and various `oci8` drivers) could not be located or loaded.
+6. **Git and GitHub Repository Issues:** After deleting my GitHub repository, Git was still connected to the old repository because the local project still contained the hidden `.git` folder. This caused errors when connecting the project to a new GitHub repository.
 
 
 ---
@@ -79,6 +80,7 @@ The purpose of this project is to become familiar with the Laravel framework by 
 3. **Solution to Laravel Installation Errors:** I resolved the red terminal errors by installing the global Laravel installer package properly via Composer (`composer global require laravel/installer`) and making sure Composer's global bin directory was registered in the system path.
 4. **Solution to Syntax Error:** I opened the `php.ini` file using a text editor, navigated directly to the line causing the unexpected parenthesis error, and removed the stray character while ensuring proper commenting syntax.
 5. **Solution to Module Warnings:** I methodically searched the `php.ini` file for unneeded extensions (`extension=ftp`, `extension=snmp`, etc.) and placed a semicolon (`;`) at the front of each line to comment them out, resulting in a clean output.
+6. **Solution to the Git Repository Issue:** I deleted the hidden `.git` folder inside the project directory, reinitialized the repository using `git init`, connected it to the new GitHub repository, and pushed the project again using meaningful commit messages.
 
 ---
 
